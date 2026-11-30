@@ -2,13 +2,13 @@
 
 | Component | Specification |
 |-----------|---------------|
-| CPU Model | ... |
-| CPU Cores | ... |
-| Total RAM | ... |
-| Available RAM | ... |
-| Primary Storage | ... (SSD/HDD) |
-| Operating System | ... |
-| Kernel Version | ... |
+| CPU Model | 13th Gen Intel(R) Core(TM) i3-1315U |
+| CPU Cores | 8 |
+| Total RAM | 3.7Gi |
+| Available RAM | 3.2Gi |
+| Primary Storage | 722.9M HDD (sda) |
+| Operating System | Ubuntu 26.04.1 LTS |
+| Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
 ## Binary Number Representation
 
