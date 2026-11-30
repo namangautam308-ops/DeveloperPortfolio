@@ -1,0 +1,12 @@
+==============================================
+ Name: <Your Naman> | Roll No: <2601730266> | Date: Mon Nov 30 05:32:36 UTC 2026
+==============================================
+CPU Model : 13th Gen Intel(R) Core(TM) i3-1315U
+CPU Cores : 8
+Memory    : Total=3.7Gi, Used=429Mi
+Top 3 processes by CPU:
+  PID 12488  CPU% 100  sort
+  PID 12487  CPU% 100  ps
+  PID 12478  CPU% 8.3  /bin/bash
+==============================================
+Report generated successfully.
