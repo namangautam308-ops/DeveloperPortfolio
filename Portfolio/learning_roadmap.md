@@ -1,4 +1,3 @@
-git add Portfolio/learning_roadmap.md && git commit -m "docs: add personalised learning roadmap"
 # Learning Roadmap: Naman
 
 ## Semester 1 (current)
@@ -8,13 +7,13 @@ git add Portfolio/learning_roadmap.md && git commit -m "docs: add personalised l
 
 ## Semester 2
 - Data Structures (arrays, linked lists, stacks, queues, trees)
-- Databases (SQL, basic design and queries)
+- Databases (SQL basics, queries, simple schema design)
 - Web basics (HTML, CSS, JavaScript)
 
-## Semester 3 onwards: TRACK
-- Topics: (list 3 to 4 topics for your track)
-- Tools: (list tools you want to learn)
-- Projects: (one or two project ideas)
+## Semester 3 onwards: DevOps
+- **Topics:** CI/CD pipelines, containers, infrastructure as code, monitoring, cloud basics
+- **Tools:** GitHub Actions, Docker, Kubernetes, Terraform, Prometheus
+- **Projects:** a CI pipeline that tests and deploys a small web app; a Dockerised app running on a cloud VM
 
 ## Certification (before end of Semester 2)
-- (for example GitHub Foundations, Linux Essentials, or AWS Cloud Practitioner)
+- GitHub Foundations (or Linux Essentials), to back up my Git and Linux skills
