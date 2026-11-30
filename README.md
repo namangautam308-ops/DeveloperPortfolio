@@ -15,3 +15,5 @@ Capstone portfolio by Naman (Your Full Name), Your University. It brings togethe
 
 ## Screenshots
 ![Backup demo](Screenshots/backup_demo.png)
+![GitHub profile](Screenshots/github_profile.png)
+![LinkedIn profile](Screenshots/linkedin_profile.png)
