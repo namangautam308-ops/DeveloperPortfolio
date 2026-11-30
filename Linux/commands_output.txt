@@ -1,0 +1,66 @@
+=== ls -la ~ ===
+total 92
+drwxr-x--- 8 Naman Naman 4096 Nov 30 04:27 .
+drwxr-xr-x 3 root  root  4096 Oct 30 04:12 ..
+-rw------- 1 Naman Naman 6129 Nov 30 04:25 .bash_history
+-rw-r--r-- 1 Naman Naman  220 Oct 30 04:12 .bash_logout
+-rw-r--r-- 1 Naman Naman 3771 Oct 30 04:12 .bashrc
+-rw-r--r-- 1 Naman Naman 2283 Oct 30 15:29 .bashrc.save
+-rw-r--r-- 1 Naman Naman 3784 Oct 30 15:30 .bashrc.save.1
+-rw-r--r-- 1 Naman Naman   61 Oct 30 15:44 .bashrc.save.2
+drwxr-x--- 4 Naman Naman 4096 Oct 30 04:13 .cache
+drwxr-x--- 3 Naman Naman 4096 Oct 30 04:13 .config
+-rw-r--r-- 1 Naman Naman   97 Nov 30 04:27 .gitconfig
+drwxr-xr-x 2 Naman Naman 4096 Oct 30 04:13 .landscape
+-rw------- 1 Naman Naman   28 Nov  7 07:10 .lesshst
+drwx------ 3 Naman Naman 4096 Oct 30 15:27 .local
+-rw-rw-r-- 1 Naman Naman    0 Nov 30 03:55 .motd_shown
+-rw-r--r-- 1 Naman Naman  807 Oct 30 04:12 .profile
+drwxr-xr-x 8 Naman Naman 4096 Nov 30 04:14 DeveloperPortfolio
+-rw------- 1 Naman Naman  288 Oct 30 15:49 buggy_script.sh.save
+-rw------- 1 Naman Naman  158 Oct 30 16:15 buggy_script.sh.save.1
+drwxr-xr-x 4 Naman Naman 4096 Nov  5 16:50 cse103_lab
+-rw------- 1 Naman Naman  355 Oct 30 15:59 defensive_script.sh.save
+-rw------- 1 Naman Naman  398 Oct 30 15:55 fixed_script.sh.save
+-rwxr-xr-x 1 Naman Naman    0 Oct 30 16:40 perm_test.sh
+-rw-r--r-- 1 Naman Naman  104 Oct 30 16:49 students.txt
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.4  24628 15464 ?        Ss   04:50   0:04 /usr/lib/systemd/systemd --system --deserialize=57
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  04:50   0:00 /init
+root           3  0.0  0.0   3680  2216 hvc0     S+   04:50   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  04:50   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.5  50652 20464 ?        S<s  04:50   0:00 /usr/lib/systemd/systemd-journald
+systemd+      83  0.0  0.3  22416 14468 ?        Ss   04:50   0:00 /usr/lib/systemd/systemd-resolved
+root          91  0.1  0.3  34784 11988 ?        Ss   04:50   0:01 /usr/lib/systemd/systemd-udevd
+root         116  0.0  0.0   2888  1952 ?        Ss   04:50   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         122  0.0  0.0   4472  3128 ?        Ss   04:50   0:00 /usr/sbin/cron -f -P
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         162G  141G   22G  87% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  955G   1% /
+none            1.9G   60K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  524K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             162G  141G   22G  87% /mnt/c
+D:\             315G  154M  315G   1% /mnt/d
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           374M   12K  374M   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       418Mi       3.1Gi       4.1Mi       171Mi       3.2Gi
+Swap:          1.0Gi          0B       1.0Gi
